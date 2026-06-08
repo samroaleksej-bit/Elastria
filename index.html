@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хроники Пепельного Мира</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <div class="page">
+
+    <nav class="site-nav">
+      <a class="logo" href="index.html">⚜ Хроники Пепельного Мира</a>
+      <span class="nav-hint">Летопись эпох</span>
+    </nav>
+
+    <header class="index-hero">
+      <span class="hero-emblem">⚜</span>
+      <h1>Хроники Пепельного Мира</h1>
+      <p class="subtitle">— Летопись эпох —</p>
+      <p class="scroll-hint">↓ Листай вниз</p>
+    </header>
+
+    <section class="timeline-section">
+      <p class="timeline-title">⚔ Эпохи мира ⚔</p>
+      <div class="timeline" id="timeline">
+        <!-- заполняется из data/epochs.js -->
+      </div>
+    </section>
+
+  </div><!-- .page -->
+
+  <!-- Lightbox (не используется на главной, но шаблон единый) -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close">✕</button>
+    <img src="" alt="">
+  </div>
+
+  <script src="data/epochs.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/particles.js"></script>
+</body>
+</html>

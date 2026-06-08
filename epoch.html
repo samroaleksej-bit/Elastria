@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Эпоха — Хроники</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <div class="page">
+
+    <!-- HERO -->
+    <section class="epoch-hero" id="epoch-hero">
+      <div class="epoch-hero-bg"></div>
+      <div class="epoch-hero-gradient"></div>
+      <div class="epoch-hero-content">
+        <a class="epoch-back" href="index.html">← Все эпохи</a>
+        <div class="epoch-years-badge"></div>
+        <h1 class="epoch-title"></h1>
+        <p class="epoch-subtitle-line"></p>
+        <p class="epoch-tagline"></p>
+      </div>
+    </section>
+
+    <!-- MUSIC BAR -->
+    <div class="music-bar" id="music-bar">
+      <button class="music-btn" title="Воспроизвести">▶</button>
+      <div class="music-info">
+        <div class="music-title-text"></div>
+        <div class="music-label">Атмосфера эпохи</div>
+      </div>
+      <div class="music-progress-wrap">
+        <span class="music-time music-time-cur">0:00</span>
+        <div class="music-progress">
+          <div class="music-progress-fill"></div>
+        </div>
+        <span class="music-time music-time-tot">0:00</span>
+      </div>
+      <div class="volume-wrap">
+        <span class="volume-icon">🔈</span>
+        <input type="range" class="volume-slider" min="0" max="1" step="0.05" value="0.5">
+      </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="epoch-content">
+
+      <!-- ЛОР -->
+      <section class="fade-in">
+        <div class="section-label">Хроника</div>
+        <div class="lore-text" id="lore-text"></div>
+      </section>
+
+      <div class="divider"><span class="divider-icon">◆</span></div>
+
+      <!-- ГЕРОИ -->
+      <section class="fade-in" id="heroes-section">
+        <div class="section-label">Герои эпохи</div>
+        <div class="heroes-list" id="heroes-list"></div>
+      </section>
+
+      <div class="divider"><span class="divider-icon">◆</span></div>
+
+      <!-- ХОД СОБЫТИЙ -->
+      <section class="fade-in" id="chronicle-section">
+        <div class="section-label">Ход событий</div>
+        <div class="chronicle-list" id="chronicle-list"></div>
+      </section>
+
+      <div class="divider"><span class="divider-icon">◆</span></div>
+
+      <!-- КЛЮЧЕВЫЕ СОБЫТИЯ -->
+      <section class="fade-in">
+        <div class="section-label">Ключевые события</div>
+        <ul class="key-events" id="key-events"></ul>
+      </section>
+
+      <div class="divider"><span class="divider-icon">◆</span></div>
+
+      <!-- ПЕРСОНАЖИ -->
+      <section class="fade-in">
+        <div class="section-label">Персонажи эпохи</div>
+        <div class="characters-grid" id="characters-grid"></div>
+      </section>
+
+      <div class="divider"><span class="divider-icon">◆</span></div>
+
+      <!-- ГАЛЕРЕЯ -->
+      <section class="fade-in">
+        <div class="section-label">Галерея</div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </section>
+
+    </main>
+
+  </div><!-- .page -->
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close">✕</button>
+    <img src="" alt="">
+    <div class="lightbox-caption"></div>
+  </div>
+
+  <script src="data/epochs.js"></script>
+  <script src="js/epoch.js"></script>
+  <script src="js/particles.js"></script>
+</body>
+</html>
